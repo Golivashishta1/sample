@@ -4,11 +4,10 @@
 
   <groupId>as</groupId>
   <artifactId>CampusMgmtSyatem</artifactId>
-
-  <packing>jar</packing>
+	<version>1.0.0</version>
 
   <name>JPROJECT</name>
-  <url>local:host:8080/FoodSystem</url>
+  <url>http://localhost:8080/FoodSystem</url>
 
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -17,22 +16,38 @@
   <dependencies>
     <dependency>
       <groupId>junit</groupId>
-      <artifactId>as</artifactId>
+      <artifactId>junit</artifactId>
       <version>3.8.1</version>
       <scope>test</scope>
     </dependency>
   </dependencies>
   <build>
+    <finalName>Food-system-xyz</finalName>
     <plugins>
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
         <version>3.13.0</version>
         <configuration>
+     
           <release>8</release>
         </configuration>
       </plugin>
+      
+      <plugin>
+      <groupId>org.apache.maven.plugins</groupId>
+      <artifactId>maven-jar-plugin</artifactId>
+      <version>3.3.0</version>
+      <configuration>
+        <archive>
+          <manifest>
+            <addClasspath>true</addClasspath>
+            <mainClass>SE.CampusMgmtSyatem.App</mainClass>
+          </manifest>
+        </archive>
+      </configuration>
+    </plugin>
     </plugins>
-    <finalName>Food-system-xyz>/FinalName>
   </build>
+  <packaging>jar</packaging>
 </project>
